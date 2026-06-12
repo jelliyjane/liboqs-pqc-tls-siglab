@@ -1,0 +1,45 @@
+name: HAWK
+type: signature
+principal-submitters: []
+crypto-assumption: lattice
+website: null
+nist-round: 2
+standardization-status: Under NIST additional digital signature consideration
+upstream-maintenance: primary repository
+upstream-statement-url: null
+oqs-support-tier: 3
+spec-version: reference
+primary-upstream:
+  source: local HAWK reference implementation
+  spdx-license-identifier: MIT
+parameter-sets:
+- name: Hawk-512
+  claimed-nist-level: 1
+  claimed-security: EUF-CMA
+  length-public-key: 1024
+  length-secret-key: 184
+  length-signature: 555
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: ref
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: false
+    default: true
+- name: Hawk-1024
+  claimed-nist-level: 5
+  claimed-security: EUF-CMA
+  length-public-key: 2440
+  length-secret-key: 360
+  length-signature: 1221
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: ref
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: false
+    default: true

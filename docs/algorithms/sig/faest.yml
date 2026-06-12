@@ -1,0 +1,105 @@
+name: FAEST
+type: signature
+principal-submitters: []
+crypto-assumption: symmetric cryptography and zero-knowledge proofs
+website: https://faest.info
+nist-round: 2
+standardization-status: Under NIST additional digital signature consideration
+upstream-maintenance: primary repository
+upstream-statement-url: null
+oqs-support-tier: 3
+spec-version: '2.0.4'
+primary-upstream:
+  source: local FAEST reference implementation
+  spdx-license-identifier: MIT
+parameter-sets:
+- name: FAEST-128s
+  claimed-nist-level: 1
+  claimed-security: EUF-CMA
+  length-public-key: 32
+  length-secret-key: 32
+  length-signature: 4506
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: ref
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: false
+    default: true
+- name: FAEST-128f
+  claimed-nist-level: 1
+  claimed-security: EUF-CMA
+  length-public-key: 32
+  length-secret-key: 32
+  length-signature: 5924
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: ref
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: false
+    default: true
+- name: FAEST-192s
+  claimed-nist-level: 3
+  claimed-security: EUF-CMA
+  length-public-key: 48
+  length-secret-key: 40
+  length-signature: 11260
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: ref
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: false
+    default: true
+- name: FAEST-192f
+  claimed-nist-level: 3
+  claimed-security: EUF-CMA
+  length-public-key: 48
+  length-secret-key: 40
+  length-signature: 14948
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: ref
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: false
+    default: true
+- name: FAEST-256s
+  claimed-nist-level: 5
+  claimed-security: EUF-CMA
+  length-public-key: 48
+  length-secret-key: 48
+  length-signature: 20696
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: ref
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: false
+    default: true
+- name: FAEST-256f
+  claimed-nist-level: 5
+  claimed-security: EUF-CMA
+  length-public-key: 48
+  length-secret-key: 48
+  length-signature: 26548
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: ref
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: false
+    default: true

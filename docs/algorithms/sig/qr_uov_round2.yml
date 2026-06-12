@@ -1,0 +1,60 @@
+name: QR-UOV-round2
+type: signature
+principal-submitters: []
+crypto-assumption: multivariate
+website: null
+nist-round: 2
+standardization-status: NIST additional digital signature round 2 reference
+upstream-maintenance: primary repository
+upstream-statement-url: null
+oqs-support-tier: 3
+spec-version: reference
+primary-upstream:
+  source: local QR-UOV round 2 reference implementation
+  spdx-license-identifier: NIST-PD
+parameter-sets:
+- name: qruov1q7L10v740m100
+  claimed-nist-level: 1
+  claimed-security: EUF-CMA
+  length-public-key: 20641
+  length-secret-key: 32
+  length-signature: 331
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: portable64a
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: true
+    default: true
+- name: qruov3q7L10v1100m140
+  claimed-nist-level: 3
+  claimed-security: EUF-CMA
+  length-public-key: 55149
+  length-secret-key: 48
+  length-signature: 489
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: portable64a
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: true
+    default: true
+- name: qruov5q7L10v1490m190
+  claimed-nist-level: 5
+  claimed-security: EUF-CMA
+  length-public-key: 135407
+  length-secret-key: 64
+  length-signature: 662
+  implementations-switch-on-runtime-cpu-features: false
+  implementations:
+  - upstream: primary-upstream
+    upstream-id: portable64a
+    supported-platforms: all
+    no-secret-dependent-branching-claimed: false
+    no-secret-dependent-branching-checked-by-valgrind: false
+    large-stack-usage: true
+    default: true

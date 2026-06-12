@@ -1,0 +1,1 @@
+/* Empty compatibility header for the SDitH reference build path used here. */

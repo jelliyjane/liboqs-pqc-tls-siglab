@@ -202,6 +202,22 @@
 #cmakedefine OQS_ENABLE_SIG_mayo_3_avx2 1
 #cmakedefine OQS_ENABLE_SIG_mayo_3_neon 1
 #cmakedefine OQS_ENABLE_SIG_mayo_5 1
+#cmakedefine OQS_ENABLE_SIG_FAEST 1
+#cmakedefine OQS_ENABLE_SIG_faest_128s 1
+#cmakedefine OQS_ENABLE_SIG_faest_128f 1
+#cmakedefine OQS_ENABLE_SIG_faest_192s 1
+#cmakedefine OQS_ENABLE_SIG_faest_192f 1
+#cmakedefine OQS_ENABLE_SIG_faest_256s 1
+#cmakedefine OQS_ENABLE_SIG_faest_256f 1
+#cmakedefine OQS_ENABLE_SIG_HAWK 1
+#cmakedefine OQS_ENABLE_SIG_hawk_512 1
+#cmakedefine OQS_ENABLE_SIG_hawk_1024 1
+#cmakedefine OQS_ENABLE_SIG_QRUOV_ROUND2 1
+#cmakedefine OQS_ENABLE_SIG_qruov1q7l10v740m100 1
+#cmakedefine OQS_ENABLE_SIG_qruov3q7l10v1100m140 1
+#cmakedefine OQS_ENABLE_SIG_qruov5q7l10v1490m190 1
+#cmakedefine OQS_ENABLE_SIG_SDITH 1
+#cmakedefine OQS_ENABLE_SIG_sdith_hypercube_cat1_gf256 1
 #cmakedefine OQS_ENABLE_SIG_mayo_5_avx2 1
 #cmakedefine OQS_ENABLE_SIG_mayo_5_neon 1
 

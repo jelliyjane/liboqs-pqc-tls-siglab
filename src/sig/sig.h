@@ -54,6 +54,30 @@ extern "C" {
 #define OQS_SIG_alg_mayo_3 "MAYO-3"
 /** Algorithm identifier for MAYO-5 */
 #define OQS_SIG_alg_mayo_5 "MAYO-5"
+/** Algorithm identifier for FAEST-128s */
+#define OQS_SIG_alg_faest_128s "FAEST-128s"
+/** Algorithm identifier for FAEST-128f */
+#define OQS_SIG_alg_faest_128f "FAEST-128f"
+/** Algorithm identifier for FAEST-192s */
+#define OQS_SIG_alg_faest_192s "FAEST-192s"
+/** Algorithm identifier for FAEST-192f */
+#define OQS_SIG_alg_faest_192f "FAEST-192f"
+/** Algorithm identifier for FAEST-256s */
+#define OQS_SIG_alg_faest_256s "FAEST-256s"
+/** Algorithm identifier for FAEST-256f */
+#define OQS_SIG_alg_faest_256f "FAEST-256f"
+/** Algorithm identifier for Hawk-512 */
+#define OQS_SIG_alg_hawk_512 "Hawk-512"
+/** Algorithm identifier for Hawk-1024 */
+#define OQS_SIG_alg_hawk_1024 "Hawk-1024"
+/** Algorithm identifier for qruov1q7L10v740m100 */
+#define OQS_SIG_alg_qruov1q7l10v740m100 "qruov1q7L10v740m100"
+/** Algorithm identifier for qruov3q7L10v1100m140 */
+#define OQS_SIG_alg_qruov3q7l10v1100m140 "qruov3q7L10v1100m140"
+/** Algorithm identifier for qruov5q7L10v1490m190 */
+#define OQS_SIG_alg_qruov5q7l10v1490m190 "qruov5q7L10v1490m190"
+/** Algorithm identifier for SDitH hypercube category 1 GF256 */
+#define OQS_SIG_alg_sdith_hypercube_cat1_gf256 "SDitH-Hypercube-Cat1-GF256"
 /** Algorithm identifier for cross-rsdp-128-balanced */
 #define OQS_SIG_alg_cross_rsdp_128_balanced "cross-rsdp-128-balanced"
 /** Algorithm identifier for cross-rsdp-128-fast */
@@ -486,7 +510,7 @@ extern "C" {
 ///// OQS_COPY_FROM_UPSTREAM_FRAGMENT_ALGS_LENGTH_START
 
 /** Number of algorithm identifiers above. */
-#define OQS_SIG_algs_length 65 + OQS_SIG_SLH_DSA_algs_length
+#define OQS_SIG_algs_length 72 + OQS_SIG_SLH_DSA_algs_length
 ///// OQS_COPY_FROM_UPSTREAM_FRAGMENT_ALGS_LENGTH_END
 
 /**
@@ -743,6 +767,18 @@ OQS_API bool OQS_SIG_supports_ctx_str(const char *alg_name);
 #ifdef OQS_ENABLE_SIG_MAYO
 #include <oqs/sig_mayo.h>
 #endif /* OQS_ENABLE_SIG_MAYO */
+#ifdef OQS_ENABLE_SIG_FAEST
+#include <oqs/sig_faest.h>
+#endif /* OQS_ENABLE_SIG_FAEST */
+#ifdef OQS_ENABLE_SIG_HAWK
+#include <oqs/sig_hawk.h>
+#endif /* OQS_ENABLE_SIG_HAWK */
+#ifdef OQS_ENABLE_SIG_QRUOV_ROUND2
+#include <oqs/sig_qruov_round2.h>
+#endif /* OQS_ENABLE_SIG_QRUOV_ROUND2 */
+#ifdef OQS_ENABLE_SIG_SDITH
+#include <oqs/sig_sdith.h>
+#endif /* OQS_ENABLE_SIG_SDITH */
 #ifdef OQS_ENABLE_SIG_CROSS
 #include <oqs/sig_cross.h>
 #endif /* OQS_ENABLE_SIG_CROSS */
