@@ -77,7 +77,18 @@ extern "C" {
 /** Algorithm identifier for qruov5q7L10v1490m190 */
 #define OQS_SIG_alg_qruov5q7l10v1490m190 "qruov5q7L10v1490m190"
 /** Algorithm identifier for SDitH hypercube category 1 GF256 */
+/** Algorithm identifier for SDitH-Hypercube-Cat1-GF256 */
 #define OQS_SIG_alg_sdith_hypercube_cat1_gf256 "SDitH-Hypercube-Cat1-GF256"
+/** Algorithm identifier for SDitH-Hypercube-Cat3-GF256 */
+#define OQS_SIG_alg_sdith_hypercube_cat3_gf256 "SDitH-Hypercube-Cat3-GF256"
+/** Algorithm identifier for SDitH-Hypercube-Cat5-GF256 */
+#define OQS_SIG_alg_sdith_hypercube_cat5_gf256 "SDitH-Hypercube-Cat5-GF256"
+/** Algorithm identifier for SDitH-Threshold-Cat1-GF256 */
+#define OQS_SIG_alg_sdith_threshold_cat1_gf256 "SDitH-Threshold-Cat1-GF256"
+/** Algorithm identifier for SDitH-Threshold-Cat3-GF256 */
+#define OQS_SIG_alg_sdith_threshold_cat3_gf256 "SDitH-Threshold-Cat3-GF256"
+/** Algorithm identifier for SDitH-Threshold-Cat5-GF256 */
+#define OQS_SIG_alg_sdith_threshold_cat5_gf256 "SDitH-Threshold-Cat5-GF256"
 /** Algorithm identifier for cross-rsdp-128-balanced */
 #define OQS_SIG_alg_cross_rsdp_128_balanced "cross-rsdp-128-balanced"
 /** Algorithm identifier for cross-rsdp-128-fast */
@@ -510,7 +521,7 @@ extern "C" {
 ///// OQS_COPY_FROM_UPSTREAM_FRAGMENT_ALGS_LENGTH_START
 
 /** Number of algorithm identifiers above. */
-#define OQS_SIG_algs_length 72 + OQS_SIG_SLH_DSA_algs_length
+#define OQS_SIG_algs_length 82 + OQS_SIG_SLH_DSA_algs_length
 ///// OQS_COPY_FROM_UPSTREAM_FRAGMENT_ALGS_LENGTH_END
 
 /**

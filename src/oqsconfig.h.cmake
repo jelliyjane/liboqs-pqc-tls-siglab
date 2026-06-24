@@ -218,6 +218,11 @@
 #cmakedefine OQS_ENABLE_SIG_qruov5q7l10v1490m190 1
 #cmakedefine OQS_ENABLE_SIG_SDITH 1
 #cmakedefine OQS_ENABLE_SIG_sdith_hypercube_cat1_gf256 1
+#cmakedefine OQS_ENABLE_SIG_sdith_hypercube_cat3_gf256 1
+#cmakedefine OQS_ENABLE_SIG_sdith_hypercube_cat5_gf256 1
+#cmakedefine OQS_ENABLE_SIG_sdith_threshold_cat1_gf256 1
+#cmakedefine OQS_ENABLE_SIG_sdith_threshold_cat3_gf256 1
+#cmakedefine OQS_ENABLE_SIG_sdith_threshold_cat5_gf256 1
 #cmakedefine OQS_ENABLE_SIG_mayo_5_avx2 1
 #cmakedefine OQS_ENABLE_SIG_mayo_5_neon 1
 

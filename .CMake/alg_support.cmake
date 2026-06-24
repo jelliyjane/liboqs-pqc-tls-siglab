@@ -207,6 +207,11 @@ cmake_dependent_option(OQS_ENABLE_SIG_qruov3q7l10v1100m140 "" ON "OQS_ENABLE_SIG
 cmake_dependent_option(OQS_ENABLE_SIG_qruov5q7l10v1490m190 "" ON "OQS_ENABLE_SIG_QRUOV_ROUND2" OFF)
 option(OQS_ENABLE_SIG_SDITH "Enable SDitH algorithm family" OFF)
 cmake_dependent_option(OQS_ENABLE_SIG_sdith_hypercube_cat1_gf256 "" ON "OQS_ENABLE_SIG_SDITH" OFF)
+cmake_dependent_option(OQS_ENABLE_SIG_sdith_hypercube_cat3_gf256 "" ON "OQS_ENABLE_SIG_SDITH" OFF)
+cmake_dependent_option(OQS_ENABLE_SIG_sdith_hypercube_cat5_gf256 "" ON "OQS_ENABLE_SIG_SDITH" OFF)
+cmake_dependent_option(OQS_ENABLE_SIG_sdith_threshold_cat1_gf256 "" ON "OQS_ENABLE_SIG_SDITH" OFF)
+cmake_dependent_option(OQS_ENABLE_SIG_sdith_threshold_cat3_gf256 "" ON "OQS_ENABLE_SIG_SDITH" OFF)
+cmake_dependent_option(OQS_ENABLE_SIG_sdith_threshold_cat5_gf256 "" ON "OQS_ENABLE_SIG_SDITH" OFF)
 
 option(OQS_ENABLE_SIG_CROSS "Enable cross algorithm family" ON)
 cmake_dependent_option(OQS_ENABLE_SIG_cross_rsdp_128_balanced "" ON "OQS_ENABLE_SIG_CROSS" OFF)
