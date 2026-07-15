@@ -1,6 +1,10 @@
 # SPDX-License-Identifier: MIT
 
-set(SDITH_REFERENCE_ROOT "/home/ubuntu/pq-sig-refs/SDitH/Reference_Implementation" CACHE PATH "Path to SDitH reference implementation root")
+set(SDITH_REFERENCE_ROOT "${CMAKE_CURRENT_LIST_DIR}/upstream/Reference_Implementation" CACHE PATH "Path to SDitH reference implementation root")
+
+if(NOT EXISTS "${SDITH_REFERENCE_ROOT}/Hypercube_Variant/sdith_hypercube_cat1_gf256/gf2p32.c")
+    message(FATAL_ERROR "SDitH reference sources not found in ${SDITH_REFERENCE_ROOT}")
+endif()
 
 set(SDITH_OBJS)
 

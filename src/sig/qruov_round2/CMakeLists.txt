@@ -1,6 +1,10 @@
 # SPDX-License-Identifier: MIT
 
-set(QRUOV_ROUND2_SRC_DIR "/home/jane/Desktop/pq-sig-refs/QR-UOV-round2/src" CACHE PATH "Path to QR-UOV Round 2 source directory")
+set(QRUOV_ROUND2_SRC_DIR "${CMAKE_CURRENT_LIST_DIR}/upstream/src" CACHE PATH "Path to QR-UOV Round 2 source directory")
+
+if(NOT EXISTS "${QRUOV_ROUND2_SRC_DIR}/qruov1q7L10v740m100/portable64a/Fql.c")
+    message(FATAL_ERROR "QR-UOV Round 2 reference sources not found in ${QRUOV_ROUND2_SRC_DIR}")
+endif()
 
 function(add_qruov_round2_param name pretty_dir)
     string(TOUPPER "${name}" upper_name)

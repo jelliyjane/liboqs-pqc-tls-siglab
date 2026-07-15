@@ -1,6 +1,10 @@
 # SPDX-License-Identifier: MIT
 
-set(HAWK_SRC_DIR "/home/jane/Desktop/pq-sig-refs/HAWK/src" CACHE PATH "Path to HAWK source directory")
+set(HAWK_SRC_DIR "${CMAKE_CURRENT_LIST_DIR}/upstream/src" CACHE PATH "Path to HAWK source directory")
+
+if(NOT EXISTS "${HAWK_SRC_DIR}/hawk_kgen.c")
+    message(FATAL_ERROR "HAWK reference sources not found in ${HAWK_SRC_DIR}")
+endif()
 
 set(HAWK_SRCS
     ${HAWK_SRC_DIR}/hawk_kgen.c

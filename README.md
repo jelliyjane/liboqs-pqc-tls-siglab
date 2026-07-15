@@ -40,6 +40,10 @@ The OQS project is supported by the [Post-Quantum Cryptography Alliance](https:/
 
 OQS is running a survey to better understand our community. We would like to hear from organizations and individuals about their interest in and use of the Open Quantum Safe project. Please take a few minutes to fill out the survey: https://linuxfoundation.surveymonkey.com/r/oqssurvey
 
+### Experimental fork source layout
+
+This experimental fork vendors the HAWK, QR-UOV Round 2, and SDitH reference sources under each algorithm's `src/sig/<family>/upstream` directory. A checkout therefore builds without any external `pq-sig-refs` directory or machine-specific absolute path. The original upstream license files are retained beside the vendored sources. CMake cache variables may still override these paths for development builds.
+
 ## Status
 
 ### Supported Algorithms
